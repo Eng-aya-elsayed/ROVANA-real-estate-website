@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+body {
+    background-color: #F5F0E7;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+
+    box-shadow: 5px 5px 4px 4px rgb(227, 182, 120);
+    width: fit-content;
+    border-radius: 15%;
+   text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #E3B678;
+}
+
+.limg {
+    width: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+}
+
+.lp {
+    font-style: italic;
+    width: fit-content;
+}
+
+.navbar {
+    box-shadow: 4px 5px 4px 2px rgb(227, 182, 120);
+    width: fit-content;
+}
+.h2style {
+    border-left: 5px solid #E3B678;
+    padding-left: 15px;
+    font-family: 'Cormorant Garamond', serif;
+}
+video {
+    width:fit-content;
+    height: 350px;
+    
+    margin: 20px auto;
+    border-radius: 15px;
+   
+}
+details > table > tbody > tr > td > img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
